@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+WORK_LOG.txt
+
+# OS
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Temp
+*.tmp
+*.bak
+
+# Office docs (large binaries)
+*.docx
+*.xlsx
+*.pdf
+
+# Advertising data (private)
+negative_keywords_ua.txt
+pmax_*.txt
+google_ads_budget_script.js
+gtm_tracking_snippet.js
